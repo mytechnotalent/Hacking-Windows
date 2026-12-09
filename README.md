@@ -4,11 +4,11 @@
 
 <br>
 
-# Today's Tutorial [December 8, 2026]
-## Lesson 376: RP2350 ARM Assembler Course (Chapter 6: The Fetch-Decode-Execute Cycle in Detail)
-This lesson will teach the fetch and decode cycle in more detail within the MCU.
+# Today's Tutorial [December 9, 2026]
+## Lesson 377: RP2350 ARM Assembler Course (Chapter 7: ARM Cortex-M33 ISA Overview)
+This lesson will teach the ARM Cortex-M33 ISA overview within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-06.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-07.md) to read the lesson and see the code.
 
 <br>
 
