@@ -4,11 +4,11 @@
 
 <br>
 
-# Today's Tutorial [December 11, 2026]
-## Lesson 379: RP2350 ARM Assembler Course (Chapter 9: ARM Arithmetic and Logic Instructions)
-This lesson will teach ARM arithmetic and logic instructions within the MCU.
+# Today's Tutorial [December 12, 2026]
+## Lesson 380: RP2350 ARM Assembler Course (Chapter 10: ARM Memory Access Instructions)
+This lesson will teach ARM memory access instructions within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-09.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-10.md) to read the lesson and see the code.
 
 <br>
 
