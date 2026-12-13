@@ -4,14 +4,6 @@
 
 <br>
 
-# Today's Tutorial [December 13, 2026]
-## Lesson 381: RP2350 ARM Assembler Course (Chapter 11: ARM Branch Instructions)
-This lesson will teach ARM branch instructions within the MCU.
-
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-11.md) to read the lesson and see the code.
-
-<br>
-
 # Hacking Windows
 The book and code repo for the FREE Hacking Windows book by Kevin Thomas.
 
